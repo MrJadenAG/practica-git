@@ -1,2 +1,1 @@
-Mi primera práctica con Git
-Segunda línea de prueba
+Versión editada en main
